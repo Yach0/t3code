@@ -1,0 +1,34 @@
+packages/source-control-gitlab/src/server/GitLabCli.ts
+  s_0d618c70f94266::t_e6fdd6b974c009 354,916,937-939
+packages/source-control-gitlab/src/server/GitLabSourceControlProvider.ts
+  s_0d618c70f94266::t_e6fdd6b974c009 400
+packages/source-control-gitlab/src/server/GitLabSourceControlProvider.test.ts
+  s_0d618c70f94266::t_9be7575157e0ae 240-253,268,276-283
+  s_04169d3a7cfbba::t_b68cfc74a34977 284
+packages/source-control-gitlab/src/server/GitLabCli.test.ts
+  s_0d618c70f94266::t_9be7575157e0ae 130,138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "38d3ea014bf1d6626a23877428b8088a48dd1574",
+  "prompts": {},
+  "sessions": {
+    "s_04169d3a7cfbba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2aa29-7555-7dc1-945e-3a47682cc99a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yacha <yacha@orangefox.tech>"
+    },
+    "s_0d618c70f94266": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2aa24-ae8e-72a1-b152-070626894617",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yacha <yacha@orangefox.tech>"
+    }
+  }
+}
