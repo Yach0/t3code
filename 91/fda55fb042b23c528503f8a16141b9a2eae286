@@ -1,0 +1,24 @@
+apps/server/src/peer/PeerLinks.ts
+  s_0d618c70f94266::t_0ba3c1e688f4fa 65
+  s_0d618c70f94266::t_1dc80a7a1f80ec 300,307,320,322,669-671
+apps/server/src/peer/PeerLinks.test.ts
+  s_0d618c70f94266::t_0c992fab6f3a52 5,291-315,317,319-324
+  s_0d618c70f94266::t_94eed1a7d6b83b 316,318
+  s_0d618c70f94266::t_f2a6bc8942e9ba 325-328
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "91fda55fb042b23c528503f8a16141b9a2eae286",
+  "prompts": {},
+  "sessions": {
+    "s_0d618c70f94266": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2aa24-ae8e-72a1-b152-070626894617",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yacha <yacha@orangefox.tech>"
+    }
+  }
+}
